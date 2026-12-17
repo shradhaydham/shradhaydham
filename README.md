@@ -18,7 +18,7 @@ Independent personal projects, separate from employer and client intellectual pr
 
 | Project | Engineering focus | Status |
 | --- | --- | --- |
-| TaskForge | Background jobs, retries and worker architecture | Planned |
+| [TaskForge](https://github.com/shradhaydham/taskforge) | Background jobs, retries and worker architecture | Prototype published |
 | OrderFlow | Event-driven orders and inventory | Planned |
 | DocIntel | Document ingestion and semantic retrieval | Planned |
 | GateKeeper | Distributed rate limiting and API protection | Planned |
